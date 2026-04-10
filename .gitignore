@@ -1,0 +1,28 @@
+.DS_Store
+
+# Local environment
+.env
+.venv/
+venv/
+env/
+
+# Python caches and test output
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated data and model/report artifacts
+data/processed/
+data/raw/
+artifacts/models/*
+!artifacts/models/.gitkeep
+!artifacts/models/house_unet.pt
+artifacts/metrics/*.png
+artifacts/predictions/*.png
+house_mask.png
+
+# Notebook checkpoints
+.ipynb_checkpoints/

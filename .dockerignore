@@ -1,0 +1,17 @@
+.git/
+.github/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.env
+
+data/
+artifacts/metrics/
+artifacts/predictions/
+house_mask.png
+*.ipynb
+
